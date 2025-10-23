@@ -23,12 +23,6 @@ class Term:
         return NotImplemented
 
     def __lt__(self, other):
-        if isinstance(other, Term):
-            if len(self.factors) == len(other.factors):
-                return sorted(self.factors) < sorted(other.factors)
-            if len(self.factors) < len(other.factors):
-                return True
-            return False
         return NotImplemented
 
     def __repr__(self):
