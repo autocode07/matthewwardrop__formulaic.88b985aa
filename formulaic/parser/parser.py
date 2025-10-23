@@ -75,16 +75,7 @@ class FormulaParser:
             if len(tokens) == 0:
                 tokens = [one]
             else:
-                try:
-                    tilde_index = len(tokens) - 1 - tokens[::-1].index('~')
-                    if tilde_index == len(tokens) - 1:
-                        tokens.append(one)
-                    else:
-                        tokens.insert(tilde_index + 1, one)
-                        tokens.insert(tilde_index + 2, plus)
-                except ValueError:
-                    tokens.insert(0, one)
-                    tokens.insert(1, plus)
+                pass
 
         # Replace all "0"s with "-1"
         zero_index = -1
